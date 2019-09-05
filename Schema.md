@@ -11,6 +11,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 _____________________________________________________________
+#posts
 **`posts`**
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
