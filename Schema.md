@@ -1,0 +1,42 @@
+#Database Schema
+**`users`**
+
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+**`posts`**
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `user_id`         | integer   | not null,                 |
+| `location`        | string    | not null, indexed, unique |
+| `photo_url`       | string    | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+**`likes`**
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `post_id`         | integer   | not null, indexed, unique |
+| `user_id`         | integer   | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+
+**`comments`**
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `post_id`         | integer   | not null, indexed, unique |
+| `author_id`       | integer   | not null, indexed, unique |
+| `content`         | text      | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
