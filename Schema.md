@@ -11,7 +11,6 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 _____________________________________________________________
-
 **`posts`**
 
 | column name       | data type | details                   |
@@ -23,7 +22,6 @@ _____________________________________________________________
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 _____________________________________________________________
-
 **`likes`**
 
 | column name       | data type | details                   |
@@ -33,8 +31,7 @@ _____________________________________________________________
 | `user_id`         | integer   | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-
-
+_____________________________________________________________
 **`comments`**
 
 | column name       | data type | details                   |
@@ -45,3 +42,4 @@ _____________________________________________________________
 | `content`         | text      | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+_____________________________________________________________
