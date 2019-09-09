@@ -17,7 +17,7 @@ _____________________________________________________________
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `user_id`         | integer   | not null,                 |
-| `location`        | string    | not null, indexed, unique |
+| `location`        | string    | indexed, unique |
 | `photo_url`       | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
