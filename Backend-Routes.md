@@ -19,3 +19,8 @@
 ### `likes`
   * `POST /api/posts/:post_id/likes`
   * `DELETE /api/posts/:post_id/likes`
+
+### `comments`
+  * `POST /api/posts/:post_id/comments`
+  * `DELETE /api/posts/:post_id/comments`
+
