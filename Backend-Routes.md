@@ -17,5 +17,5 @@
   * `DELETE /api/posts/:id`
 
 ### `likes`
-  * `POST /api/posts/:post_id/likes
-  * `DELETE /api/posts/:post_id/likes
+  * `POST /api/posts/:post_id/likes`
+  * `DELETE /api/posts/:post_id/likes`
